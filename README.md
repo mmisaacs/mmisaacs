@@ -1,5 +1,9 @@
-## Hi there 👋
+## Maddie Isaacs
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/mmisaacs/)<br>
+Hello! I'm Madelyn "Maddie" Isaacs. Current 4th Year CS Major at Cal Poly Pomona. 
 
+CS Interests: UI/UX, Web Development, Front-End Development, Data Science<br>
+Hobbies: Music, Scrapbook journaling. 
 <!--
 **mmisaacs/mmisaacs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -12,5 +16,4 @@ Here are some ideas to get you started:
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ Fun fact: ... 
